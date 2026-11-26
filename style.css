@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV@100..900,0&family=Monomakh&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Geologica", sans-serif;
+  color: #ebebd8;
+  background-color: #9ba685;
+}
+.staring-section {
+  width: 100vw;
+  height: 100vh;
+}
+.staring-section img {
+  width: 100vw;
+  height: 100vh;
+  filter: brightness(30%);
+}
+.navigation-bar {
+  display: flex;
+  position: absolute;
+  background-color: rgba(99, 117, 69, 0.36);
+  width: 90vw;
+  height: 5vh;
+  justify-content: space-around;
+  flex-direction: row;
+  border-radius: 31px;
+  backdrop-filter: blur(32px);
+}
+.navigation-bar p {
+  font-family: "Monomakh", system-ui;
+}
+.navigation-bar nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 2vw;
+  margin-top: 1vh;
+}
+.navigation-bar a {
+  text-decoration: none;
+  font-family: "Geologica", sans-serif;
+  color: #ebebd8;
+
+  transition: 0.3s ease-in;
+}
+.navigation-bar a:hover {
+  color: #9b9b8d;
+}
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  z-index: 1000;
+  width: 100%;
+  margin: 0;
+  top: 20px;
+  padding: 0;
+}
+.staring-section {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.staring-section img {
+  position: absolute;
+  z-index: 1;
+}
+
+.staring-section h1,
+.staring-section p,
+.staring-section a {
+  position: relative;
+  z-index: 2;
+}
+.staring-section h1 {
+  font-family: "Monomakh";
+  font-size: 5vw;
+}
+.staring-section a {
+  text-decoration: none;
+  color: #ebebd8;
+  background-color: #455230;
+  border-radius: 65px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: 80px;
+  transition: 0.3s ease-in;
+}
+.staring-section a:hover {
+  background-color: #384227;
+}
+.menu-section h1 {
+  font-family: "Monomakh", serif;
+  font-size: 5vw;
+}
+.menu-cards {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100vw;
+  justify-content: space-around;
+  height: auto;
+  gap: 20px;
+}
+.menu-card {
+  background-color: #637545;
+  border-radius: 20px;
+  height: 500px;
+}
+.menu-card p {
+  margin-left: 10px;
+  width: 90%;
+}
+.menu-card img {
+  border-radius: 40px;
+  width: 100%;
+  height: 60%;
+  margin: 0px;
+}
+.card-price {
+  font-size: 50px;
+}
